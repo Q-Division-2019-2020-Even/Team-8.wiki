@@ -17,3 +17,7 @@ Welcome to the Team-8 wiki!
 ### 1.indicate when load is picked and dropped.
 ### 2.load should be assembled in line.
 ### 3.picking and dropping load
+
+***
+
+
