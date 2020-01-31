@@ -37,5 +37,7 @@ Welcome to the Team-8 wiki!
 #  Problem definition :
 ### Design an semiautomatic robotic  arm which is user friendly . The machine constructed  should be  approximately 10 sq .cm ,it should weigh approximately 3 kg. it should at least work  for xyz hours and should carry a load upto 10 gms. the budget to build it should not exceed rs. 4000.The base of the robotic arm must be stable and should be able to pick and drop the load  .It should assemble the load in line and the robotic arm must be able to alert the user after the completion of the process. 
 
+![Uploading components and mechanism.png…]()
+
 ***
 
