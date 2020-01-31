@@ -10,10 +10,10 @@ The developed robot in this study is a stationary articulated robotic arm with 5
 
 ## DIY PROJECTS ON ROBOTIC ARM OF 5DOF
 
-https://www.youtube.com/watch?v=_B3gWd3A_SI
-https://www.electronicshub.org/robotic-arm/
-https://www.youtube.com/watch?v=z8ND777NqVE
-http://www.circuitstoday.com/simple-robotic-arm-project-using-arduino
+### https://www.youtube.com/watch?v=_B3gWd3A_SI
+### https://www.electronicshub.org/robotic-arm/
+### https://www.youtube.com/watch?v=z8ND777NqVE
+### http://www.circuitstoday.com/simple-robotic-arm-project-using-arduino
 ## COMPONENTS
 1.	Arduino Uno
 2.	5 x Analog Feedback Micro Servo(metal or plastic gears)
@@ -24,8 +24,8 @@ http://www.circuitstoday.com/simple-robotic-arm-project-using-arduino
 
 ### Reference links
 
-https://youtu.be/yJcRlzYcW5c
-https://youtu.be/dzyKqRVN2kc
+### https://youtu.be/yJcRlzYcW5c
+### https://youtu.be/dzyKqRVN2kc
 
 The robotic arm consists of servo motor which is used for angular rotations of the arm for catching items (to hold items, to release, to rotate, to place). This servomotor works on the principle of Fleming’s left hand rule and is controlled using the microcontroller programming technique.
 
