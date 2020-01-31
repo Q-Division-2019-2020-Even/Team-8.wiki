@@ -1,4 +1,16 @@
 Welcome to the Team-8 wiki!
+# QUESTIONS
+### 1. What should be the size of the machine?
+### 2.How much should the machine weigh?
+### 3.What is the budget to build it?
+### 4.How much time the machine should work?
+### 5.How much the maximum weight a machine should lift?
+### 6.How many DOF should it be?
+### 7.Whether it should be Automatic or Semi-Automatic?
+### 8.Whether it should alert the user after the completion of process?
+
+
+
 # Objectives :
 ### 1. user friendly
 ### 2. semiautomatic machine
