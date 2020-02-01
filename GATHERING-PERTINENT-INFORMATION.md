@@ -28,5 +28,13 @@ The developed robot in this study is a stationary articulated robotic arm with 5
 ### https://youtu.be/dzyKqRVN2kc
 
 The robotic arm consists of servo motor which is used for angular rotations of the arm for catching items (to hold items, to release, to rotate, to place). This servomotor works on the principle of Fleming’s left hand rule and is controlled using the microcontroller programming technique.
-
-
+### table 1.
+| components        | |         Mechanism  | links       |
+| --------------- |---------------   | ---------- | ----------- |
+| Mechanical  | electronics |
+|Controller   |     | Controllers are main processors of robotic arm in act as brains main action of robotic arm |
+| arms |          |  it consists of robotic arm and consists of 3 parts 1.shoulder 2.elbow 3. wrist acts as hand of robotic arm|
+| end effector | aurdino | to store the programme | 
+| | Actuators | To produce motion at different edges |
+|  | Bread board |
+ 
