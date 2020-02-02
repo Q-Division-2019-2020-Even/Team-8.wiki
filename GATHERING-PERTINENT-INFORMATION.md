@@ -45,3 +45,15 @@ The robotic arm consists of servo motor which is used for angular rotations of t
 
 ![ axis](https://www.researchgate.net/publication/319127421/figure/fig2/AS:631651373695060@1527608831974/Five-degrees-of-freedom-robot-arm-model.png).
 ![robotic manipulator](https://www.researchgate.net/profile/Muhammad_Aftab8/publication/272163214/figure/fig1/AS:293433727696896@1446971460635/TQ-MA3000-5-DOF-Robotic-Manipulator.png)
+
+
+###  function tree
+                       ROBOTIC ARM   
+
+ | hold robotic arm -> |    Pick the Load  ->     | Drop the load -> |  
+| ----------        | ------ | ------ |
+| provision to rotate the robotic arm around the base  |   proper gripping of the load  |  assemble in line   | 
+| provision to hold the battery   |   | Revert back to its original position after dropping | 
+ | provision to on and off machine |
+
+
