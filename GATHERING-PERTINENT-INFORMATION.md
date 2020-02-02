@@ -1,8 +1,9 @@
 # 5 DOF ROBOTIC ARM
 Learning any new things is always a challenge factor. Nowadays a challenge factor. Nowadays this world is shrinking because the technology developed very fastly.
 Robotic arm is one of the popular concepts in robotic community. The MNC companies are using automation systems for all works because the machines are so fast, so accurate and main thing is its saving time.one of the most important automation machines is ROBOTIC ARM. It works in parts assembly lines, pick and place functions and etc.
-![](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwiHxdy3nq7nAhUZ6nMBHeldCUkQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.researchgate.net%2Ffigure%2FRobotic-Arm-Degree-of-Freedom_fig4_317281798&psig=AOvVaw2pzui5frCYTV2TQ-39aHc5&ust=1580573548351909)
+
 ## REVIEW ON EXISTING SOLUTIONS
+![](http://robosoftsystems.co.in/img/lab/arm1.jpg)
 
 Robots are used in different fields such as industrial, military, space exploration, and medical applications. These robots could be classified as manipulator robots and cooperate with other parts of automated or semi-automated equipment to achieve tasks such as loading, unloading, spray painting, welding, and assembling
 Generally robots are designed, built and controlled via a computer or a controlling device which uses a specific program or algorithm. Programs and robots are designed in a way that when the program changes, the behaviour of the robot changes accordingly resulting in a very flexible task achieving.
