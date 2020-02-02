@@ -27,6 +27,8 @@ The developed robot in this study is a stationary articulated robotic arm with 5
 
 ### https://youtu.be/yJcRlzYcW5c
 ### https://youtu.be/dzyKqRVN2kc
+### instructables.com
+### mechatronics.com
 
 The robotic arm consists of servo motor which is used for angular rotations of the arm for catching items (to hold items, to release, to rotate, to place). This servomotor works on the principle of Fleming’s left hand rule and is controlled using the microcontroller programming technique.
 ### table 1.
