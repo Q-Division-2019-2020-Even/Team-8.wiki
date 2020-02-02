@@ -38,7 +38,7 @@ The robotic arm consists of servo motor which is used for angular rotations of t
 | | Actuators | To produce motion at different edges |
 |  | Bread board |
 
-## images of robotic arm 
+## Images of 5DOF robotic arm 
 
 ![ axis](https://www.researchgate.net/publication/319127421/figure/fig2/AS:631651373695060@1527608831974/Five-degrees-of-freedom-robot-arm-model.png).
 ![robotic manipulator](https://www.researchgate.net/profile/Muhammad_Aftab8/publication/272163214/figure/fig1/AS:293433727696896@1446971460635/TQ-MA3000-5-DOF-Robotic-Manipulator.png)
