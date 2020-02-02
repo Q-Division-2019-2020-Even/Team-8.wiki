@@ -47,5 +47,15 @@ Welcome to the Team-8 wiki!
 | | Actuators | To produce motion at different edges |
 |  | Bread board |
 
+
+###  function tree
+                       ROBOTIC ARM   
+
+| sl.no | hold robotic arm -> |    Pick the Load  ->     | Drop the load -> |  
+| --- | ----------        | ------ | ------ |
+| 1. | provision to rotate the robotic arm around the base  |   proper gripping of the load  |  assemble in line   | 
+ | 2.|   provision to hold the battery   |   | Revert back to its original position after dropping | 
+| 3.|  provision to on and off machine |
+
 ***
 
