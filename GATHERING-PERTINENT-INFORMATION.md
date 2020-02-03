@@ -56,10 +56,4 @@ The robotic arm consists of servo motor which is used for angular rotations of t
 | provision to hold the battery   |   | Revert back to its original position after dropping | 
  | provision to on and off machine |
 
-### MORPHOLOGICAL CHART
-| SL NO  | MEAN 1 | MEAN 2 | MEAN 3 | MEAN 4 |
-| ----- | ------ |  ---- | ------   | ----- |
-| FUNCTION 1 |
-| FUNCTION 2 |                             
-| FUNCTION 3 |
-| FUNCTION 4 |
+
