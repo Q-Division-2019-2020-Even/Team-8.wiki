@@ -48,12 +48,6 @@ The robotic arm consists of servo motor which is used for angular rotations of t
 
 
 ###  function tree
-                       ROBOTIC ARM   
-
- | hold robotic arm -> |    Pick the Load  ->     | Drop the load -> |  
-| ----------        | ------ | ------ |
-| provision to rotate the robotic arm around the base  |   proper gripping of the load  |  assemble in line   | 
-| provision to hold the battery   |   | Revert back to its original position after dropping | 
- | provision to on and off machine |
+![functionstree](https://github.com/Q-Division-2019-2020-Even/Team-8/blob/master/function%20tree%20new.png?raw=true)
 
 
