@@ -1,4 +1,7 @@
 Welcome to the Team-8 wiki!
+# NEED STATEMENT:
+## In a car in industry,there is a need for a machine which can able to pick the objects from different directions and drop the objects in the assembly line.
+__
 # QUESTIONS:
 ### 1. What should be the size of the machine?
 ### 2.How much should the machine weigh?
