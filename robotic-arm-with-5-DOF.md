@@ -11,20 +11,20 @@ Welcome to the Team-8 wiki!
 
 
 
-# Objectives :
+# OJECTIVES :
 ### 1. user friendly
 ### 2. semiautomatic machine
 ### 3. safety
 ### 4.picking and dropping load safely.
 
-# Constraints : 
+# CONSTRAINTS : 
 ### 1. dimensions xyz.
 ### 2. weight xyz.
 ### 3. it should at-least work for 3 hrs.
 ### 4. lift load of weight 10 gms.
 ### 5. 5 D O F.
 
-# Functions :
+# FUNCTIONS :
 ### 1.the base of the robotic arm should be able to hold the other parts.
 ### 2.Provision to rotate robotic arm around the base 
 ### 3.The robotic arm should be able to pick the load from proper place.
@@ -48,14 +48,8 @@ Welcome to the Team-8 wiki!
 |  | Bread board |
 
 
-###  function tree
-                       ROBOTIC ARM   
-
-| sl.no | hold robotic arm -> |    Pick the Load  ->     | Drop the load -> |  
-| --- | ----------        | ------ | ------ |
-| 1. | provision to rotate the robotic arm around the base  |   proper gripping of the load  |  assemble in line   | 
- | 2.|   provision to hold the battery   |   | Revert back to its original position after dropping | 
-| 3.|  provision to on and off machine |
+### FUNCTION TREE
+            
 
 ***
 
