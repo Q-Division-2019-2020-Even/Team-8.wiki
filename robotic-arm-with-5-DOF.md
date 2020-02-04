@@ -49,6 +49,7 @@ Welcome to the Team-8 wiki!
 
 
 ### FUNCTION TREE
+![IMAGE](https://github.com/Q-Division-2019-2020-Even/Team-8/blob/master/Slide1.JPG?raw=true)
             
 
 ***
