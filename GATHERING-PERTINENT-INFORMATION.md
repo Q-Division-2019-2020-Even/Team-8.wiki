@@ -24,7 +24,7 @@ The developed robot in this study is a stationary articulated robotic arm with 5
 6.	Jumper wires
 
 ### Reference links
-
+### https://www.google.com/search?sxsrf=ACYBGNS1wgadmjqJbvhEggMsabDWnV8WOw:1580870872244&q=Modern+Robotics:+Mechanics,+Planning,+and+Control&stick=H4sIAAAAAAAAAFVPy26CQBTNLExIo3yBi5tua0IHKKVuXZsYl92QYZihKtzpXF7i5_g5fFJXrSmYuDuPe87JdZbPCy_3OJdR0oVn--G7ZFJTH2QFqTGn6vOFlFakUKp_AbQhGG9AUAmlwEYLWTekBvbkld5rhLbK30YSJnESHwc2v830Vsq2i_qBPa5OdtZe0MaXqecUYqhHz0_7gLfv9k7xiD6d700cyyCtuoE5t2hA3_qHufuHX64zvjWZIoRJX8NWyS-Bf3AFu0IgHjBfgcAMNgZrMsUvQ96ZKSEBAAA&sa=X&ved=2ahUKEwi3lpr2srnnAhV1zjgGHdoSAZcQxA0wC3oECAsQCw&sxsrf=ACYBGNS1wgadmjqJbvhEggMsabDWnV8WOw:1580870872244&biw=1396&bih=641#
 ### https://youtu.be/yJcRlzYcW5c
 ### https://youtu.be/dzyKqRVN2kc
 ### instructables.com
