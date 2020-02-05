@@ -14,7 +14,7 @@ __
 
 
 
-# OJECTIVES :
+# OBJECTIVES :
 ### 1. user friendly
 ### 2. semiautomatic machine
 ### 3. safety
