@@ -1,1 +1,1 @@
-![pugh](https://github.com/Q-Division-2019-2020-Even/Team-8/blob/master/datum.png?raw=true)
+![hehj](https://github.com/Q-Division-2019-2020-Even/Team-8/blob/master/NEWWPUGHCHART.png?raw=true)
