@@ -45,8 +45,9 @@ __
 | --------------- |---------------   | ---------- | ----------- |
 | Mechanical  | electronics |
 |Controller   |     | Controllers are main processors of robotic arm in act as brains main action of robotic arm |
-| arms |          |  it consists of robotic arm and consists of 3 parts 1.shoulder 2.elbow 3. wrist acts as hand of robotic arm|
-| end effector | aurdino | to store the programme | 
+| Arms |          |  it consists of robotic arm and consists of 3 parts 1.shoulder 2.elbow 3. wrist acts as hand of robotic arm|
+| End effector ||Acts as hand of robotic arm|
+|| Aurduino | to store the programme | 
 | | Actuators | To produce motion at different edges |
 |  | Bread board |
 
