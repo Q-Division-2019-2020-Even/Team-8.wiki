@@ -7,10 +7,11 @@ _Robotic arm with 5 dof,servo motor for rotation and movement,gripper:servo grip
 
 # DESIGN IDEA 2:
 
-![IMG_20200203_215404](https://user-images.githubusercontent.com/60085224/73769737-2ee09b80-47a1-11ea-8f49-9b656d6c20d1.jpg)
+![ro](https://user-images.githubusercontent.com/60085224/74045312-86297a80-49f2-11ea-964a-02afb9406632.jpg)
 
-_Robotic arm with 5 dof,servo motor is used for rotation and movement,gripper:Pneumatic gripper,with wooden robotic body,_
-_joystick is used as controller and solar is the source of power supply._ _
+
+___Robotic arm with 5 dof,DC motor is used for base rotation and 1 stepper and 3 servo motors is used for other arm  movements,gripper:Pneumatic gripper,with wooden robotic body,___
+___Potentiometer is used as controller and solar is the source of power supply._ ___
 
 # DESIGN IDEA 3:
 
