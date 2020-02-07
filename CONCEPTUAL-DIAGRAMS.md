@@ -21,6 +21,6 @@ _Robotic arm with 5 dof,stepper motor is used for rotation and movement,gripper:
 
 # DESIGN IDEA 4:
 
-![IMG_20200203_215311](https://user-images.githubusercontent.com/60085224/73769743-31db8c00-47a1-11ea-8100-421cf95de624.jpg)
+![sagar](https://github.com/Q-Division-2019-2020-Even/Team-8/blob/master/design%204%20new.jpeg?raw=true)
 
 _Robotic arm with 5 dof,dc and stepper motor is used for rotation and movement,gripper:servo grippper,with metllic robotic body and bluetooth is the source of control._
