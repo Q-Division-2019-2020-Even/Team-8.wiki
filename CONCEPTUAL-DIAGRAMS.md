@@ -1,7 +1,7 @@
 # DESIGN IDEA 1:
 
 
-![IMG_20200204_213528](https://user-images.githubusercontent.com/60085224/73769278-669b1380-47a0-11ea-9a61-dda8d5210db7.jpg)
+![pppppppppp](https://user-images.githubusercontent.com/60085224/74607989-6b968600-5103-11ea-92d1-252c1da83a7b.jpg)
 
 _Robotic arm with 5 dof,servo motor for rotation and movement,gripper:servo gripper,with acrylic robotic body,LED light indication,potentiometer is used as controller,adapter is used as power supply.___
 
