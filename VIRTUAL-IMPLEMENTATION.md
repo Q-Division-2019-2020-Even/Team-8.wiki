@@ -1,7 +1,7 @@
 
 # CIRCUIT DIAGRAM
 
-![IMG-20200304-WA0001](https://user-images.githubusercontent.com/60085224/75843170-76863180-5df8-11ea-8451-c14bb1fb4bb1.jpg)
+![IMG-20200304-WA0001](https://github.com/Q-Division-2019-2020-Even/Team-8/blob/master/New%20circuit%20diagram%20Team%208.jpeg?raw=true)
 
 
 # FLOW CHART
